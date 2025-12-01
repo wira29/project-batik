@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Batik Parang",
+    "description": "Motif klasik melambangkan kesinambungan, keteguhan, dan semangat yang tak terputus.",
+    "image_url": "/batik/batik-1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Batik Kawung",
+    "description": "Terinspirasi dari buah aren (kolang-kaling), melambangkan kesucian, keadilan, dan kebijaksanaan.",
+    "image_url": "/batik/batik-2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Mega Mendung",
+    "description": "Awan berlapis khas Cirebon yang melambangkan kesabaran dan ketenangan batin.",
+    "image_url": "/batik/batik-3.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Batik Tujuh Rupa",
+    "description": "Asal Pekalongan dengan ragam flora-fauna pesisiran yang penuh warna.",
+    "image_url": "/batik/batik-4.jpg"
+  }
+]

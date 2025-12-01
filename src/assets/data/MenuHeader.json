@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Beranda",
+    "path": "/"
+  },
+  {
+    "label": "Motif Batik",
+    "path": "/motif"
+  },
+  {
+    "label": "Model 3D",
+    "path": "/model-3d"
+  },
+  {
+    "label": "Artikel",
+    "path": "/artikel"
+  },
+  {
+    "label": "Gallery",
+    "path": "/gallery"
+  }
+]
